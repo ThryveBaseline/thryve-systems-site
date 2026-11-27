@@ -1,0 +1,51 @@
+---
+import PostList from "./PostList.astro";
+import { allTags, pageHref, tagSlug, type Post } from "../lib/posts";
+
+interface Props {
+  posts: Post[];
+  page: number;
+  total: number;
+  base: string;
+  activeTag?: string;
+  all: Post[];
+}
+
+const { posts, page, total, base, activeTag, all } = Astro.props;
+const tags = allTags(all);
+const pages = Array.from({ length: total }, (_, index) => index + 1);
+---
+
+<div class="col">
+  <ul class="filters">
+    <li>
+      <a href="/blogs/learn" aria-current={!activeTag ? "page" : undefined}>All</a>
+    </li>
+    {
+      tags.map(([tag]) => {
+        const slug = tagSlug(tag);
+        return (
+          <li>
+            <a href={`/blogs/learn/tag/${slug}`} aria-current={activeTag === slug ? "page" : undefined}>
+              {tag}
+            </a>
+          </li>
+        );
+      })
+    }
+  </ul>
+  {posts.length === 0 ? <p>Nothing under this tag.</p> : <PostList posts={posts} />}
+  {
+    total > 1 && (
+      <nav class="pager" aria-label="Pages">
+        {page > 1 && <a href={pageHref(base, page - 1)}>Previous</a>}
+        {pages.map((number) => (
+          <a href={pageHref(base, number)} aria-current={number === page ? "page" : undefined}>
+            {number}
+          </a>
+        ))}
+        {page < total && <a href={pageHref(base, page + 1)}>Next</a>}
+      </nav>
+    )
+  }
+</div>

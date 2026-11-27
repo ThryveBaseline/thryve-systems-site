@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import PostList from "../components/PostList.astro";
+import FollowJourney from "../components/FollowJourney.astro";
+import { allPosts } from "../lib/posts";
+import { site } from "../config/site";
+
+const posts = (await allPosts()).filter((post) => !post.data.archived);
+---
+
+<Base title={site.name} description={site.description} path="/">
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Chris Ellington</h1>
+        <p>
+          I lost 90 pounds on a GLP-1 my doctor prescribed. I started writing down the practical parts that didn't come with the prescription, mostly hydration, appetite, and digestion. I used to sell supplements, and I don't anymore.
+        </p>
+      </div>
+      <img class="hero-logo" src="/images/logo.jpg" width="1024" height="1024" alt="Thryve logo, a gold T on navy." />
+    </div>
+  </section>
+  <section class="band">
+    <div class="col">
+      <h2>Posts</h2>
+      <PostList posts={posts.slice(0, 8)} />
+      <p><a href="/blogs/learn">All posts</a></p>
+      <FollowJourney />
+    </div>
+  </section>
+</Base>

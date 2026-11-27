@@ -1,0 +1,18 @@
+---
+import { site, visibleSocials, disclaimer } from "../config/site";
+---
+
+<footer class="site-footer">
+  <div class="col">
+    <ul class="footer-links">
+      <li><a href="/blogs/learn">Writing</a></li>
+      <li><a href="/pages/our-story">About</a></li>
+      <li><a href="/archive">Archive</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/legal">Legal</a></li>
+      {visibleSocials.map((item) => <li><a href={item.href}>{item.name}</a></li>)}
+      <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+    </ul>
+    <p class="disclaimer">{disclaimer}</p>
+  </div>
+</footer>

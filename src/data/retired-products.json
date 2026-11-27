@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Summer Recovery Kit : Replenish + Hydra Max",
+    "handle": "summer-recovery-kit-replenish-hydra-max-thryve",
+    "type": "Bundle",
+    "image": "/images/cdn/CA6A6B4C-F5BB-4CA9-8434-B768FB06C53D.jpg"
+  },
+  {
+    "name": "Recovery System",
+    "handle": "recovery-system",
+    "type": "Bundle",
+    "image": "/images/cdn/CA6A6B4C-F5BB-4CA9-8434-B768FB06C53D.jpg"
+  },
+  {
+    "name": "GLP-1 Support System",
+    "handle": "glp-1-support-system",
+    "type": "Bundle",
+    "image": "/images/cdn/7A716CA1-6088-473A-AD39-D5E4692D5A11.jpg"
+  },
+  {
+    "name": "Replenish : Recovery Hydration",
+    "handle": "replenish-recovery-hydration-thryve",
+    "type": "Electrolytes",
+    "image": "/images/cdn/CA6A6B4C-F5BB-4CA9-8434-B768FB06C53D.jpg"
+  },
+  {
+    "name": "Build Your System: Complete",
+    "handle": "daily-foundation-complete",
+    "type": "Former product",
+    "image": "/images/cdn/02AC89CD-7081-4950-89B4-DD7E9E66EFAB.jpg"
+  },
+  {
+    "name": "Build Your System: Daily Foundation",
+    "handle": "build-your-system-daily-foundation",
+    "type": "Former product",
+    "image": "/images/cdn/3EF1AC75-D9C4-455B-A32B-2BC7530A426C.jpg"
+  },
+  {
+    "name": "Balance : Daily Digestive & Metabolic Support",
+    "handle": "balance-gut-inflammation-support",
+    "type": "Supplements",
+    "image": "/images/cdn/Thryvebalance.jpg"
+  },
+  {
+    "name": "Bloat : Botanical Digestive Relief Without Laxatives",
+    "handle": "bloat-fast-bloat-relief",
+    "type": "Supplements",
+    "image": "/images/cdn/Thryvebloat.jpg"
+  },
+  {
+    "name": "Hydra Max : Daily Hydration Without the Sodium Overload",
+    "handle": "hydra-max-smart-hydration-for-modern-life",
+    "type": "Electrolytes",
+    "image": "/images/cdn/IMG-4442.jpg"
+  }
+]

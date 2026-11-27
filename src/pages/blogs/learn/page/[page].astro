@@ -1,0 +1,29 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import LearnLibrary from "../../../../components/LearnLibrary.astro";
+import { allPosts, pageCount, slicePage } from "../../../../lib/posts";
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  const total = pageCount(posts.length);
+  return Array.from({ length: Math.max(0, total - 1) }, (_, index) => {
+    const page = index + 2;
+    return { params: { page: String(page) }, props: { page } };
+  });
+}
+
+const { page } = Astro.props;
+const posts = await allPosts();
+const view = slicePage(posts, page);
+const description = `Posts, page ${page}.`;
+---
+
+<Base title={`Writing, page ${page}`} description={description} path={`/blogs/learn/page/${page}`}>
+  <section class="page">
+    <div class="col">
+      <h1>Writing</h1>
+      <p>Page {page}.</p>
+    </div>
+    <LearnLibrary posts={view.items} page={page} total={view.total} base="/blogs/learn" all={posts} />
+  </section>
+</Base>

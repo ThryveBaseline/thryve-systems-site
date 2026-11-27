@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../config/site";
+
+const description = "Email Chris Ellington at hello@thryve-systems.com.";
+---
+
+<Base title="Contact" description={description} path="/contact">
+  <section class="page">
+    <div class="col">
+      <h1>Contact</h1>
+      <p>
+        Email me at <a href={`mailto:${site.email}`}>{site.email}</a>. I don't take orders for the old products.
+      </p>
+    </div>
+  </section>
+</Base>

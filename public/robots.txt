@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thryve-systems.com/sitemap-index.xml

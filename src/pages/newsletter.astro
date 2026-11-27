@@ -1,0 +1,15 @@
+---
+import Base from "../layouts/Base.astro";
+
+const description = "The email form on this preview doesn't save addresses.";
+---
+
+<Base title="Email" description={description} path="/newsletter" noindex={true}>
+  <section class="page">
+    <div class="col">
+      <h1>Nothing was saved</h1>
+      <p>The form isn't connected to an email service yet.</p>
+      <p><a href="/">Back home</a></p>
+    </div>
+  </section>
+</Base>

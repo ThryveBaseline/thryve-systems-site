@@ -1,0 +1,1356 @@
+{
+  "articles": 25,
+  "pages": 25,
+  "policies": 5,
+  "skippedPages": [
+    "press-coverage-2"
+  ],
+  "dashLeftovers": [],
+  "edits": [
+    {
+      "kind": "claim",
+      "slug": "3-types-of-bloating",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "The 3 Types of Bloating (And Why Most Debloat Supplements Only Fix One of Them)",
+      "new": "Three kinds of bloating, and why one supplement rarely covers them"
+    },
+    {
+      "kind": "claim",
+      "slug": "3-types-of-bloating",
+      "reason": "Removed a 'formula that actually works' claim.",
+      "count": 1,
+      "pattern": "The Bloat Formula That Actually Works"
+    },
+    {
+      "kind": "claim",
+      "slug": "3-types-of-bloating",
+      "reason": "Removed a fast full-spectrum relief heading.",
+      "count": 1,
+      "pattern": "The Fast, Full-Spectrum Approach to Bloat Relief"
+    },
+    {
+      "kind": "claim",
+      "slug": "3-types-of-bloating",
+      "reason": "Removed a fast-relief claim for Bloat.",
+      "count": 1,
+      "pattern": "was built for \\*\\*fast relief\\*\\* across ALL three bloat types:?"
+    },
+    {
+      "kind": "voice",
+      "slug": "3-types-of-bloating",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 15
+    },
+    {
+      "kind": "voice",
+      "slug": "3-types-of-bloating",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 12
+    },
+    {
+      "kind": "claim",
+      "slug": "best-electrolytes-for-glp-1",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "Best Electrolytes for People on a GLP-1 (Ozempic, Wegovy, Zepbound)",
+      "new": "What to look for in an electrolyte drink on a GLP-1"
+    },
+    {
+      "kind": "link",
+      "slug": "best-electrolytes-for-glp-1",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "best-electrolytes-for-glp-1",
+      "old": "[GLP-1 Support System](https://thryve-systems.com/products/glp-1-support-system)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "best-electrolytes-for-glp-1",
+      "old": "[Replenish](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "best-electrolytes-for-glp-1",
+      "old": "[**Explore the GLP-1 Support System \u2192**](https://thryve-systems.com/products/glp-1-support-system)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "best-electrolytes-summer-heat-heavy-sweating",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "Best Electrolytes for Summer Heat and Heavy Sweating (2026 Guide)",
+      "new": "Electrolytes for summer heat and heavy sweating"
+    },
+    {
+      "kind": "link",
+      "slug": "best-electrolytes-summer-heat-heavy-sweating",
+      "old": "[Replenish](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "best-electrolytes-summer-heat-heavy-sweating",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "best-electrolytes-summer-heat-heavy-sweating",
+      "old": "[**Shop Replenish for heat and heavy sweat \u2192**](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "daily-gut-reset",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "The Daily Gut Reset: How a Complete Gut\u2013Brain Formula Helps You Feel Better Every Day",
+      "new": "A daily gut routine, and what a formula cannot do"
+    },
+    {
+      "kind": "claim",
+      "slug": "daily-gut-reset",
+      "reason": "Removed a feel-better-every-day product claim.",
+      "count": 1,
+      "pattern": "how it can help you feel better every day"
+    },
+    {
+      "kind": "voice",
+      "slug": "daily-gut-reset",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 20
+    },
+    {
+      "kind": "voice",
+      "slug": "daily-gut-reset",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 15
+    },
+    {
+      "kind": "voice",
+      "slug": "daily-gut-reset",
+      "reason": "Removed dashes from the title.",
+      "count": 1
+    },
+    {
+      "kind": "voice",
+      "slug": "electrolyte-ratio",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 2
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-every-day-or-only-when-you-sweat",
+      "old": "[Replenish](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-every-day-or-only-when-you-sweat",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-every-day-or-only-when-you-sweat",
+      "old": "[Recovery System](https://thryve-systems.com/products/recovery-system)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-every-day-or-only-when-you-sweat",
+      "old": "[**Start a daily habit with Hydra Max \u2192**](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-vs-water-when-water-isnt-enough",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-vs-water-when-water-isnt-enough",
+      "old": "[Replenish](/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-vs-water-when-water-isnt-enough",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-vs-water-when-water-isnt-enough",
+      "old": "[Replenish](/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-vs-water-when-water-isnt-enough",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "everyday-bloating-causes",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "The Hidden Causes of Everyday Bloating (and How to Fix Them Without Laxatives)",
+      "new": "Everyday bloating: common triggers, without the laxatives"
+    },
+    {
+      "kind": "claim",
+      "slug": "everyday-bloating-causes",
+      "reason": "Removed a fast-acting botanical claim.",
+      "count": 1,
+      "pattern": "just fast, soothing botanicals"
+    },
+    {
+      "kind": "claim",
+      "slug": "everyday-bloating-causes",
+      "reason": "Removed a guaranteed-relief line.",
+      "count": 1,
+      "pattern": "Real relief[^.]*without the harsh stuff\\.?"
+    },
+    {
+      "kind": "voice",
+      "slug": "everyday-bloating-causes",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 14
+    },
+    {
+      "kind": "voice",
+      "slug": "everyday-bloating-causes",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 14
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "Fast Bloat Relief That Works: The Science Behind Fennel, Ginger, Coriander & Soothing Botanicals",
+      "new": "Fennel, ginger, and other botanicals people use for bloating"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed a fast-relief product claim.",
+      "count": 1,
+      "pattern": "one that works fast, feels gentle, and supports your digestion instead of beating it up\\.?"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed a timed bloating claim.",
+      "count": 1,
+      "pattern": "can ease bloating quickly"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed a 'kicks in quickly' claim.",
+      "count": 1,
+      "pattern": "kicks in[\u201d\\\"']?\\s*quickly"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed a fast-relief heading.",
+      "count": 1,
+      "pattern": "Fast Relief That Still Feels Gentle"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed a faster-relief claim.",
+      "count": 1,
+      "pattern": "faster post-meal relief"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed on-demand relief language.",
+      "count": 1,
+      "pattern": "anytime you want fast, gentle relief"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed a fast-relief product promise.",
+      "count": 1,
+      "pattern": "\\*\\*fast relief\\*\\*, \\*\\*gentle action\\*\\*, and \\*\\*real digestive support\\*\\*"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed an efficacy claim and marked the product retired.",
+      "count": 1,
+      "pattern": "It.s clean, effective, and designed for everyday life\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed a consistency/efficacy claim for fennel.",
+      "count": 1,
+      "pattern": "It.s fast, gentle, and extremely consistent for the .tight balloon. feeling\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed a feel-it-now call to action.",
+      "count": 1,
+      "pattern": "Want Relief You Can Feel\\?"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed an on-demand comfort claim.",
+      "count": 1,
+      "pattern": "Fast, gentle comfort whenever you need it\\.?"
+    },
+    {
+      "kind": "claim",
+      "slug": "fast-bloat-relief",
+      "reason": "Marked capsule directions as a retired label, not advice.",
+      "count": 1,
+      "pattern": "Take \\*\\*2 capsules\\*\\*:"
+    },
+    {
+      "kind": "voice",
+      "slug": "fast-bloat-relief",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 12
+    },
+    {
+      "kind": "voice",
+      "slug": "fast-bloat-relief",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 14
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-dehydration",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "Why GLP-1 Users Get Dehydrated No Matter How Much Water They Drink (And What Actually Fixes It)",
+      "new": "Why you can still feel dry on a GLP-1 when you drink plenty of water"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-dehydration",
+      "reason": "Removed a claim that Hydra Max solves GLP-1 dehydration.",
+      "count": 1,
+      "pattern": "Hydra Max was literally built to solve this problem:?"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-dehydration",
+      "reason": "Removed an immediate-fix claim.",
+      "count": 1,
+      "pattern": "And once you fix it, you feel the difference immediately\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-dehydration",
+      "reason": "Removed a fast-fix heading.",
+      "count": 1,
+      "pattern": "How to Fix GLP-1 Dehydration Fast"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-dehydration",
+      "reason": "Removed a 'formula that works' claim.",
+      "count": 1,
+      "pattern": "The GLP-1 Hydration Formula That Works"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-dehydration",
+      "reason": "Removed a claim that this hydration pattern treats GLP-1 users.",
+      "count": 1,
+      "pattern": "Potassium-Forward Hydration Works BETTER for GLP-1 Users"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-dehydration",
+      "reason": "Removed 'what actually fixes it' from the dehydration article.",
+      "count": 1,
+      "pattern": "what actually \\*?fixes\\*? it"
+    },
+    {
+      "kind": "voice",
+      "slug": "glp-1-dehydration",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 14
+    },
+    {
+      "kind": "voice",
+      "slug": "glp-1-dehydration",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 6
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-fatigue-vs-dehydration",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "GLP-1 Fatigue vs. Dehydration: How to Tell the Difference (And Fix Both Fast)",
+      "new": "GLP-1 fatigue and dehydration: how the two overlap"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-fatigue-vs-dehydration",
+      "reason": "Removed 'fix both quickly' language.",
+      "count": 1,
+      "pattern": "how to fix both quickly and safely"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-fatigue-vs-dehydration",
+      "reason": "Removed a fast-fix heading.",
+      "count": 1,
+      "pattern": "How to Fix GLP-1 Fatigue & Dehydration Fast"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-fatigue-vs-dehydration",
+      "reason": "Removed a rapid fatigue-fix claim.",
+      "count": 1,
+      "pattern": "Fix the hydration piece, and fatigue rapidly improves\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-fatigue-vs-dehydration",
+      "reason": "Removed a claim that the product meets GLP-1 medical needs.",
+      "count": 1,
+      "pattern": "Hydra Max hits every requirement GLP-1 users actually need:?"
+    },
+    {
+      "kind": "voice",
+      "slug": "glp-1-fatigue-vs-dehydration",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 25
+    },
+    {
+      "kind": "voice",
+      "slug": "glp-1-fatigue-vs-dehydration",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 7
+    },
+    {
+      "kind": "link",
+      "slug": "glp-1-hydration-daily-routine",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "glp-1-hydration-daily-routine",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "glp-1-hydration-daily-routine",
+      "old": "[Replenish](/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-hydration",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "The GLP-1 Hydration Problem: Why Dehydration Feels Worse on Tirzepatide & Semaglutide (And What Helps)",
+      "new": "Hydration on tirzepatide and semaglutide"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-hydration",
+      "reason": "Removed GLP-1 engineering claim.",
+      "count": 1,
+      "pattern": "Hydration Max was engineered around modern hydration needs[^.]*\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-hydration",
+      "reason": "Removed a biology-matching product claim.",
+      "count": 1,
+      "pattern": "Smart hydration that works with your biology\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-hydration",
+      "reason": "Withdrew a user-outcome claim.",
+      "count": 1,
+      "pattern": "Most users feel a difference in:"
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-hydration",
+      "reason": "Removed a 2 to 5 day effect claim.",
+      "count": 1,
+      "pattern": "within 2\\s*[\u2013\u2014-]?\\s*to\\s*5 days\\.|within 2\\s*[\u2013\u2014-]\\s*5 days\\."
+    },
+    {
+      "kind": "voice",
+      "slug": "glp-1-hydration",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 11
+    },
+    {
+      "kind": "voice",
+      "slug": "glp-1-hydration",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 6
+    },
+    {
+      "kind": "claim",
+      "slug": "gut-supplements-stress",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "Why Most Gut Supplements Don\u2019t Fix Stress-Related Gut Issues (And What Actually Helps)",
+      "new": "Why probiotics often miss stress-related gut discomfort"
+    },
+    {
+      "kind": "claim",
+      "slug": "gut-supplements-stress",
+      "reason": "Removed a 'what actually fixes' claim.",
+      "count": 1,
+      "pattern": "What Actually Fixes Stress-Induced Gut Issues"
+    },
+    {
+      "kind": "claim",
+      "slug": "gut-supplements-stress",
+      "reason": "Removed a 'formula that works' claim.",
+      "count": 1,
+      "pattern": "Formula That Works"
+    },
+    {
+      "kind": "claim",
+      "slug": "gut-supplements-stress",
+      "reason": "Removed an inflammation-treatment indication.",
+      "count": 1,
+      "pattern": "inflammation-driven digestion issues"
+    },
+    {
+      "kind": "voice",
+      "slug": "gut-supplements-stress",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 19
+    },
+    {
+      "kind": "voice",
+      "slug": "gut-supplements-stress",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 11
+    },
+    {
+      "kind": "link",
+      "slug": "how-much-sodium-in-electrolyte-drink",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "how-much-sodium-in-electrolyte-drink",
+      "old": "[Replenish](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "how-much-sodium-in-electrolyte-drink",
+      "old": "[**Compare Replenish and Hydra Max \u2192**](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "hydra-max-vs-replenish-which-electrolyte",
+      "old": "[**Hydra Max**](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "hydra-max-vs-replenish-which-electrolyte",
+      "old": "[**Replenish**](/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "hydra-max-vs-replenish-which-electrolyte",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "hydra-max-vs-replenish-which-electrolyte",
+      "old": "[Replenish](/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "hydration-when-appetite-is-down",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "hydration-when-appetite-is-down",
+      "old": "[GLP-1 Support System](https://thryve-systems.com/products/glp-1-support-system)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "hydration-when-appetite-is-down",
+      "old": "[**Support daily hydration with Hydra Max \u2192**](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "low-sodium-electrolyte-powder",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "low-sodium-electrolyte-powder",
+      "old": "[Replenish](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "low-sodium-electrolyte-powder",
+      "old": "[**See Hydra Max, the low-sodium daily electrolyte \u2192**](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "muscle-cramps-and-electrolytes",
+      "old": "[Replenish](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "muscle-cramps-and-electrolytes",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "muscle-cramps-and-electrolytes",
+      "old": "[**Support hydration and muscle function with Replenish \u2192**](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "post-sauna-post-workout-recovery-hydration",
+      "old": "[Replenish](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "post-sauna-post-workout-recovery-hydration",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "post-sauna-post-workout-recovery-hydration",
+      "old": "[Recovery System](https://thryve-systems.com/products/recovery-system)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "post-sauna-post-workout-recovery-hydration",
+      "old": "[**Recover with Replenish \u2192**](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "potassium-forward-hydration",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "The Hydration Upgrade You Didn\u2019t Know You Needed: Why Potassium-Forward Hydration Works Better",
+      "new": "Why potassium-forward hydration is a different pattern"
+    },
+    {
+      "kind": "claim",
+      "slug": "potassium-forward-hydration",
+      "reason": "Removed an almost-immediate effect claim.",
+      "count": 1,
+      "pattern": "You feel the difference almost immediately[^.]*\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "potassium-forward-hydration",
+      "reason": "Removed GLP-1 engineering claim.",
+      "count": 1,
+      "pattern": "Hydration Max was literally engineered with GLP-1 hydration needs in mind\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "potassium-forward-hydration",
+      "reason": "Marked the product unavailable.",
+      "count": 1,
+      "pattern": "Hydration Max is available now\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "potassium-forward-hydration",
+      "reason": "Removed an upgrade call to action.",
+      "count": 1,
+      "pattern": "Ready to Feel the Upgrade\\??"
+    },
+    {
+      "kind": "claim",
+      "slug": "potassium-forward-hydration",
+      "reason": "Removed a claim that aminos can fix GLP-1 hydration issues.",
+      "count": 1,
+      "pattern": "A sodium-heavy drink won.t fix those issues\\.\\s*But a balanced potassium-forward electrolyte with functional aminos \\*can\\*\\."
+    },
+    {
+      "kind": "voice",
+      "slug": "potassium-forward-hydration",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 19
+    },
+    {
+      "kind": "voice",
+      "slug": "potassium-forward-hydration",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 9
+    },
+    {
+      "kind": "claim",
+      "slug": "signs-of-dehydration-what-helps",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "Signs of Dehydration (And What Actually Helps)",
+      "new": "Signs of dehydration, and what is worth trying"
+    },
+    {
+      "kind": "link",
+      "slug": "signs-of-dehydration-what-helps",
+      "old": "[Hydra Max](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "signs-of-dehydration-what-helps",
+      "old": "[Replenish](https://thryve-systems.com/products/replenish-recovery-hydration-thryve)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "signs-of-dehydration-what-helps",
+      "old": "[**Start with Hydra Max for daily hydration \u2192**](https://thryve-systems.com/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "signs-of-dehydration-what-helps",
+      "reason": "Removed a product-first hydration instruction.",
+      "count": 1,
+      "pattern": "Start with Hydra Max for daily hydration\\s*\u2192?"
+    },
+    {
+      "kind": "claim",
+      "slug": "signs-of-dehydration-what-helps",
+      "reason": "Removed 'what actually fixes them' from the dehydration signs article.",
+      "count": 1,
+      "pattern": "what actually fixes them"
+    },
+    {
+      "kind": "claim",
+      "slug": "signs-of-dehydration-what-helps",
+      "reason": "Removed a claim that Hydra Max fixes everyday dehydration.",
+      "count": 1,
+      "pattern": "is built for this everyday baseline"
+    },
+    {
+      "kind": "claim",
+      "slug": "sodium-vs-potassium",
+      "reason": "Removed a 'formula that actually works' heading.",
+      "count": 1,
+      "pattern": "The Modern Hydration Formula That Actually Works"
+    },
+    {
+      "kind": "claim",
+      "slug": "sodium-vs-potassium",
+      "reason": "Removed a claim that Hydra Max solves sodium-formula problems.",
+      "count": 1,
+      "pattern": "Hydra Max was built to solve the issues that sodium-heavy formulas cause:?"
+    },
+    {
+      "kind": "voice",
+      "slug": "sodium-vs-potassium",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 21
+    },
+    {
+      "kind": "voice",
+      "slug": "sodium-vs-potassium",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 10
+    },
+    {
+      "kind": "voice",
+      "slug": "stress-gut-brain-axis",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 11
+    },
+    {
+      "kind": "voice",
+      "slug": "stress-gut-brain-axis",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 14
+    },
+    {
+      "kind": "voice",
+      "slug": "stress-gut-brain-axis",
+      "reason": "Removed dashes from the title.",
+      "count": 2
+    },
+    {
+      "kind": "claim",
+      "slug": "tired-and-bloated-doing-everything-right",
+      "reason": "Softened the public title. The URL is unchanged.",
+      "old": "Why You Still Feel Tired and Bloated When You\u2019re \u201cDoing Everything Right\u201d \u2014 The Hidden Link Between Hydration, Electrolytes & Digestion",
+      "new": "Tired and bloated while doing the usual things right"
+    },
+    {
+      "kind": "claim",
+      "slug": "tired-and-bloated-doing-everything-right",
+      "reason": "Removed a fix-both claim.",
+      "count": 1,
+      "pattern": "Until you fix BOTH sides\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "tired-and-bloated-doing-everything-right",
+      "reason": "Removed a brand-level fix claim.",
+      "count": 1,
+      "pattern": "Thryve fixes both\\."
+    },
+    {
+      "kind": "claim",
+      "slug": "tired-and-bloated-doing-everything-right",
+      "reason": "Removed a built-for-this treatment claim.",
+      "count": 1,
+      "pattern": "\\(Balance was literally built for this[^.]*\\."
+    },
+    {
+      "kind": "voice",
+      "slug": "tired-and-bloated-doing-everything-right",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 19
+    },
+    {
+      "kind": "voice",
+      "slug": "tired-and-bloated-doing-everything-right",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 7
+    },
+    {
+      "kind": "voice",
+      "slug": "tired-and-bloated-doing-everything-right",
+      "reason": "Removed dashes from the title.",
+      "count": 1
+    },
+    {
+      "kind": "empty",
+      "slug": "collab",
+      "reason": "Shopify page body was empty. Published an explicit empty notice."
+    },
+    {
+      "kind": "voice",
+      "slug": "contact",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 1
+    },
+    {
+      "kind": "link",
+      "slug": "daily-hydration-busy-life",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "daily-hydration-busy-life",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 6
+    },
+    {
+      "kind": "policy",
+      "slug": "data-sharing-opt-out",
+      "reason": "The Shopify privacy opt-out widget could not be migrated. Replaced it with an email request."
+    },
+    {
+      "kind": "link",
+      "slug": "digestive-support-without-extremes",
+      "old": "[Learn more about Bloat \u2192](/products/bloat-fast-bloat-relief)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "digestive-support-without-extremes",
+      "reason": "Removed a within-hours relief claim.",
+      "count": 1,
+      "pattern": "For some people, this means relief within hours\\."
+    },
+    {
+      "kind": "voice",
+      "slug": "digestive-support-without-extremes",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 5
+    },
+    {
+      "kind": "voice",
+      "slug": "digestive-support-without-extremes",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 5
+    },
+    {
+      "kind": "link",
+      "slug": "electrolytes-without-sugar",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "electrolytes-without-sugar",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 5
+    },
+    {
+      "kind": "link",
+      "slug": "gentle-hydration-sensitive-stomach",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "gentle-hydration-sensitive-stomach",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 7
+    },
+    {
+      "kind": "link",
+      "slug": "glp-1-support",
+      "old": "[Shop the GLP-1 Support System](/products/glp-1-support-system)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "glp-1-support",
+      "old": "[Or browse all GLP-1 support products \u2192](/collections/glp-1-support)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "glp-1-support",
+      "reason": "Past tense, and removed any reading that the line treats GLP-1 therapy.",
+      "count": 1,
+      "pattern": "Thryve.s GLP-1 line is designed to help you cover those everyday bases"
+    },
+    {
+      "kind": "voice",
+      "slug": "glp-1-support",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 7
+    },
+    {
+      "kind": "claim",
+      "slug": "glp1-support-system",
+      "reason": "Replaced the sales page. Removed GLP-1 electrolyte-shift, fix-hydration, metabolic-support, and on-demand relief claims, and the 90 lb stat beside products."
+    },
+    {
+      "kind": "voice",
+      "slug": "glp1-what-works",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 14
+    },
+    {
+      "kind": "link",
+      "slug": "gut-health-beyond-probiotics",
+      "old": "[Learn more about Bloat \u2192](/products/bloat-fast-bloat-relief)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "gut-health-beyond-probiotics",
+      "old": "[Learn more about Balance \u2192](/products/balance-gut-inflammation-support)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "gut-health-beyond-probiotics",
+      "reason": "Removed a within-hours effect claim.",
+      "count": 1,
+      "pattern": "Some people notice digestive ease from botanicals within hours\\."
+    },
+    {
+      "kind": "voice",
+      "slug": "gut-health-beyond-probiotics",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 5
+    },
+    {
+      "kind": "voice",
+      "slug": "gut-health-beyond-probiotics",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 7
+    },
+    {
+      "kind": "link",
+      "slug": "hydra-max",
+      "old": "[Shop Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "claim",
+      "slug": "hydra-max",
+      "reason": "Removed a feel-better product line.",
+      "count": 1,
+      "pattern": "This is hydration for people who want to feel better, not buzzed\\."
+    },
+    {
+      "kind": "voice",
+      "slug": "hydra-max",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 6
+    },
+    {
+      "kind": "voice",
+      "slug": "hydration-changing-appetite",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 3
+    },
+    {
+      "kind": "link",
+      "slug": "hydration-vs-water-alone",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "hydration-vs-water-alone",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 7
+    },
+    {
+      "kind": "link",
+      "slug": "ingredients-transparency",
+      "old": "[Shop the System](/collections/all)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "ingredients-transparency",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 5
+    },
+    {
+      "kind": "link",
+      "slug": "low-appetite-hydration",
+      "old": "[Hydra Max](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "low-appetite-hydration",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 4
+    },
+    {
+      "kind": "link",
+      "slug": "metabolic-balance-what-actually-matters",
+      "old": "[Learn more about Balance \u2192](/products/balance-gut-inflammation-support)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "metabolic-balance-what-actually-matters",
+      "reason": "Removed decorative emoji so the reading voice stays calm.",
+      "count": 5
+    },
+    {
+      "kind": "voice",
+      "slug": "metabolic-balance-what-actually-matters",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 5
+    },
+    {
+      "kind": "link",
+      "slug": "mission",
+      "old": "[Hydra Max  \n$34.95](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "mission",
+      "old": "[Balance  \n$39.95](/products/balance-gut-inflammation-support)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "mission",
+      "old": "[Bloat  \n$24.95](/products/bloat-fast-bloat-relief)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "mission",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 1
+    },
+    {
+      "kind": "link",
+      "slug": "our-standards",
+      "old": "[Step One\n\nHydra Max\n\nDaily Hydration Foundation\n\nView product \u2192](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "our-standards",
+      "old": "[Step Two\n\nBalance\n\nMetabolic & Digestive Support\n\nView product \u2192](/products/balance-gut-inflammation-support)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "link",
+      "slug": "our-standards",
+      "old": "[Step Three\n\nBloat\n\nDigestive Comfort & Relief\n\nView product \u2192](/products/bloat-fast-bloat-relief)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "our-standards",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 1
+    },
+    {
+      "kind": "claim",
+      "slug": "our-story",
+      "reason": "Owner-stated 90 lb loss. Removed supplement testing as a cause of the weight loss.",
+      "count": 1,
+      "pattern": "After losing a significant amount of weight through better daily habits, dietary changes, supplement testing, and a GLP-1 wellness approach"
+    },
+    {
+      "kind": "voice",
+      "slug": "our-story",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 1
+    },
+    {
+      "kind": "claim",
+      "slug": "our-story",
+      "reason": "Closed the founder story by retiring the formulas and naming the catch-all product claim as the thing Thryve will not do."
+    },
+    {
+      "kind": "press",
+      "slug": "press-coverage-2",
+      "reason": "Dropped the press page entirely, including CBS, NBC, ABC, and FOX. The old URL redirects home."
+    },
+    {
+      "kind": "claim",
+      "slug": "replenish",
+      "reason": "Replaced the coming-soon page. Removed sleep-harder, recover-faster, HRV, and GLP-1 formulation claims."
+    },
+    {
+      "kind": "claim",
+      "slug": "replenish",
+      "reason": "Dropped 'Coming Soon' from the title. Replenish is not launching."
+    },
+    {
+      "kind": "claim",
+      "slug": "shipping-returns",
+      "reason": "Past-tense shipping offer. The store is closed.",
+      "count": 1,
+      "pattern": "We offer\\s*\\*?\\*?FREE STANDARD SHIPPING\\*?\\*?\\s*on all orders of \\$75 or more[^.]*\\."
+    },
+    {
+      "kind": "link",
+      "slug": "whats-in-balance-and-why-its-there",
+      "old": "[Shop Balance \u2192](/products/balance-gut-inflammation-support)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "whats-in-balance-and-why-its-there",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 3
+    },
+    {
+      "kind": "link",
+      "slug": "whats-in-hydra-max",
+      "old": "[Shop Hydra Max \u2192](/products/hydra-max-smart-hydration-for-modern-life)",
+      "new": "retired archive link",
+      "reason": "Product and collection links point at the retired archive, not a shop."
+    },
+    {
+      "kind": "voice",
+      "slug": "whats-in-hydra-max",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 9
+    },
+    {
+      "kind": "voice",
+      "slug": "whats-in-hydra-max",
+      "reason": "Removed dashes from the title.",
+      "count": 1
+    },
+    {
+      "kind": "voice",
+      "slug": "whats-in-it-and-why-its-there-1",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 9
+    },
+    {
+      "kind": "policy",
+      "slug": "refund-policy",
+      "old": "[INSERT RETURN ADDRESS]",
+      "new": "a blank return-address field. That placeholder is removed. Email hello@thryve-systems.com about a past order. No return mailing address is published here",
+      "reason": "Removed the unfinished return-address placeholder."
+    },
+    {
+      "kind": "policy",
+      "slug": "terms-of-service",
+      "reason": "Removed the Shopify [NOTE TO MERCHANT] template instruction so it is not published as policy text."
+    },
+    {
+      "kind": "policy",
+      "slug": "terms-of-service",
+      "old": "[INSERT TRADING NAME]",
+      "reason": "Removed an unfinished Shopify [INSERT] placeholder."
+    },
+    {
+      "kind": "policy",
+      "slug": "terms-of-service",
+      "old": "[INSERT BUSINESS ADDRESS]",
+      "reason": "Removed an unfinished Shopify [INSERT] placeholder."
+    },
+    {
+      "kind": "policy",
+      "slug": "terms-of-service",
+      "old": "[INSERT BUSINESS PHONE NUMBER]",
+      "reason": "Removed an unfinished Shopify [INSERT] placeholder."
+    },
+    {
+      "kind": "policy",
+      "slug": "terms-of-service",
+      "old": "[INSERT BUSINESS REGISTRATION NUMBER]",
+      "reason": "Removed an unfinished Shopify [INSERT] placeholder."
+    },
+    {
+      "kind": "policy",
+      "slug": "terms-of-service",
+      "old": "[INSERT VAT NUMBER]",
+      "reason": "Removed an unfinished Shopify [INSERT] placeholder."
+    },
+    {
+      "kind": "policy",
+      "slug": "terms-of-service",
+      "reason": "Pointed [LINK] placeholders at the migrated privacy and refund pages."
+    },
+    {
+      "kind": "policy",
+      "slug": "shipping-policy",
+      "old": "Please double-check your shipping information at checkout.",
+      "new": "On past orders, the address entered when the order was placed is the address that was used.",
+      "reason": "Removed Shopify checkout wording."
+    },
+    {
+      "kind": "policy",
+      "slug": "shipping-policy",
+      "old": "We currently offer free standard shipping on all orders.",
+      "new": "While the store was open, standard shipping inside the United States was free. Thryve no longer takes orders.",
+      "reason": "Past-tense shipping offer. The store is closed."
+    },
+    {
+      "kind": "policy",
+      "slug": "shipping-policy",
+      "old": "We process and ship orders as quickly as possible.",
+      "new": "Thryve no longer processes new orders. The timing below describes how past orders were handled.",
+      "reason": "Removed present-tense fulfillment language."
+    },
+    {
+      "kind": "voice",
+      "slug": "shipping-policy",
+      "reason": "Replaced em dashes and en dashes with sentence breaks, per brand rules.",
+      "count": 2
+    },
+    {
+      "kind": "image",
+      "reason": "Downloaded logo and social image from /cdn/shop/files/. Staged Hydra Max upload URL returned 404 and was not saved.",
+      "failed": [],
+      "files": [
+        "02AC89CD-7081-4950-89B4-DD7E9E66EFAB.jpg",
+        "3EF1AC75-D9C4-455B-A32B-2BC7530A426C.jpg",
+        "7A716CA1-6088-473A-AD39-D5E4692D5A11.png",
+        "CA6A6B4C-F5BB-4CA9-8434-B768FB06C53D.png",
+        "IMG-4442.png",
+        "Thryvebalance.jpg",
+        "Thryvebloat.jpg"
+      ]
+    }
+  ]
+}

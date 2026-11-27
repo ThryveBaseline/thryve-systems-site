@@ -1,0 +1,19 @@
+---
+import Base from "../../../layouts/Base.astro";
+import LearnLibrary from "../../../components/LearnLibrary.astro";
+import { allPosts, slicePage } from "../../../lib/posts";
+
+const posts = await allPosts();
+const page = slicePage(posts, 1);
+const description = "Posts by Chris Ellington on GLP-1s, hydration, and digestion.";
+---
+
+<Base title="Writing" description={description} path="/blogs/learn">
+  <section class="page">
+    <div class="col">
+      <h1>Writing</h1>
+      <p>Posts about GLP-1s, hydration, and digestion. The supplements are not for sale.</p>
+    </div>
+    <LearnLibrary posts={page.items} page={1} total={page.total} base="/blogs/learn" all={posts} />
+  </section>
+</Base>

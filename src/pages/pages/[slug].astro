@@ -1,0 +1,28 @@
+---
+import { render, getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import FollowJourney from "../../components/FollowJourney.astro";
+
+export async function getStaticPaths() {
+  const pages = await getCollection("pages");
+  return pages.map((page) => ({ params: { slug: page.id }, props: { page } }));
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+const story = page.id === "our-story";
+const path = `/pages/${page.id}`;
+---
+
+<Base title={page.data.title} description={page.data.description} path={path}>
+  <article class="page">
+    <div class="col">
+      <h1>{page.data.title}</h1>
+      {page.data.notice && <p class="disclaimer">{page.data.notice}</p>}
+      <div class="prose">
+        <Content />
+      </div>
+      {story && <FollowJourney id="about-email" />}
+    </div>
+  </article>
+</Base>

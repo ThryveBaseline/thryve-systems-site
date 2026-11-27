@@ -1,0 +1,26 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+
+const policies = (await getCollection("legal")).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const description = "Privacy, terms, refunds, and shipping. Thryve no longer sells products.";
+---
+
+<Base title="Legal" description={description} path="/legal">
+  <section class="page">
+    <div class="col">
+      <h1>Legal</h1>
+      <p>I don't sell or ship supplements anymore. These pages are the old store policies, kept for past orders.</p>
+      <ul class="plain-list">
+        {
+          policies.map((policy) => (
+            <li>
+              <a href={`/legal/${policy.id}`}>{policy.data.title}</a>
+            </li>
+          ))
+        }
+      </ul>
+      <p><a href="/pages/data-sharing-opt-out">Privacy choices</a></p>
+    </div>
+  </section>
+</Base>

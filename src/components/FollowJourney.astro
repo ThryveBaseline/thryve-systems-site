@@ -1,0 +1,27 @@
+---
+import { visibleSocials } from "../config/site";
+import EmailSignup from "./EmailSignup.astro";
+
+interface Props {
+  id?: string;
+}
+
+const { id = "email" } = Astro.props;
+---
+
+<section class="subscribe" id={id} aria-labelledby={`${id}-title`}>
+  <h2 id={`${id}-title`}>Email</h2>
+  <p>
+    If you want a note when I publish something, leave your address.
+    {
+      visibleSocials.map((item) => (
+        <>
+          {" "}
+          I also post on <a href={item.href}>{item.name}</a>
+          {item.name === "TikTok" ? ` (${item.handle})` : ""}.
+        </>
+      ))
+    }
+  </p>
+  <EmailSignup id={`${id}-input`} />
+</section>

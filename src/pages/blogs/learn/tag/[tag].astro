@@ -1,0 +1,37 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import LearnLibrary from "../../../../components/LearnLibrary.astro";
+import { allPosts, allTags, postsForTag, slicePage, tagSlug } from "../../../../lib/posts";
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  return allTags(posts).map(([tag]) => ({
+    params: { tag: tagSlug(tag) },
+    props: { label: tag },
+  }));
+}
+
+const { tag } = Astro.params;
+const { label } = Astro.props;
+const posts = await allPosts();
+const filtered = postsForTag(posts, tag ?? "");
+const view = slicePage(filtered, 1);
+const description = `${label} posts.`;
+---
+
+<Base title={label} description={description} path={`/blogs/learn/tag/${tag}`}>
+  <section class="page">
+    <div class="col">
+      <h1>{label}</h1>
+      <p>{filtered.length} posts.</p>
+    </div>
+  </section>
+  <LearnLibrary
+    posts={view.items}
+    page={1}
+    total={view.total}
+    base={`/blogs/learn/tag/${tag}`}
+    activeTag={tag}
+    all={posts}
+  />
+</Base>

@@ -1,0 +1,43 @@
+---
+import Base from "../../../../../../layouts/Base.astro";
+import LearnLibrary from "../../../../../../components/LearnLibrary.astro";
+import { allPosts, allTags, pageCount, postsForTag, slicePage, tagSlug } from "../../../../../../lib/posts";
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  const paths = [];
+  for (const [tag] of allTags(posts)) {
+    const slug = tagSlug(tag);
+    const count = postsForTag(posts, slug).length;
+    const total = pageCount(count);
+    for (let page = 2; page <= total; page += 1) {
+      paths.push({ params: { tag: slug, page: String(page) }, props: { label: tag, page } });
+    }
+  }
+  return paths;
+}
+
+const { tag } = Astro.params;
+const { label, page } = Astro.props;
+const posts = await allPosts();
+const filtered = postsForTag(posts, tag ?? "");
+const view = slicePage(filtered, page);
+const description = `${label} notes, page ${page}.`;
+---
+
+<Base title={`${label}, page ${page}`} description={description} path={`/blogs/learn/tag/${tag}/page/${page}`}>
+  <section class="page">
+    <div class="col">
+      <h1>{label}</h1>
+      <p>Page {page}.</p>
+    </div>
+  </section>
+  <LearnLibrary
+    posts={view.items}
+    page={page}
+    total={view.total}
+    base={`/blogs/learn/tag/${tag}`}
+    activeTag={tag}
+    all={posts}
+  />
+</Base>

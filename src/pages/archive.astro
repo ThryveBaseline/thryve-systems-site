@@ -1,0 +1,19 @@
+---
+import Base from "../layouts/Base.astro";
+import products from "../data/retired-products.json";
+
+const description = "Products Chris Ellington used to sell. They are not for sale now.";
+---
+
+<Base title="Archive" description={description} path="/archive">
+  <section class="page">
+    <div class="col">
+      <h1>Archive</h1>
+      <p>I used to sell these. They're not for sale anymore. The names are here so old links still go somewhere.</p>
+      <ul class="plain-list">
+        {products.map((product) => <li>{product.name}</li>)}
+      </ul>
+      <p><a href="/blogs/learn">Back to the posts</a></p>
+    </div>
+  </section>
+</Base>

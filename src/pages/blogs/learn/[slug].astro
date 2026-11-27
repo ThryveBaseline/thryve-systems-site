@@ -1,0 +1,83 @@
+---
+import { render } from "astro:content";
+import Base from "../../../layouts/Base.astro";
+import PostList from "../../../components/PostList.astro";
+import FollowJourney from "../../../components/FollowJourney.astro";
+import { allPosts, formatDate, readingMinutes, relatedPosts, tagSlug } from "../../../lib/posts";
+import { site, disclaimer } from "../../../config/site";
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const posts = await allPosts();
+const related = relatedPosts(posts, post);
+const minutes = readingMinutes(post.body);
+const path = `/blogs/learn/${post.id}`;
+const canonical = new URL(path, site.url).toString();
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: post.data.publishedAt,
+  dateModified: post.data.updatedAt,
+  author: {
+    "@type": "Person",
+    name: post.data.author,
+  },
+  publisher: {
+    "@type": "Organization",
+    name: site.name,
+    logo: {
+      "@type": "ImageObject",
+      url: new URL("/images/logo.jpg", site.url).toString(),
+    },
+  },
+  mainEntityOfPage: canonical,
+};
+---
+
+<Base title={post.data.title} description={post.data.description} path={path} jsonLd={jsonLd}>
+  <article class="page">
+    <div class="col">
+      <p class="meta"><a href="/blogs/learn">Writing</a></p>
+      <h1>{post.data.title}</h1>
+      <p class="meta">
+        <time datetime={post.data.publishedAt}>{formatDate(post.data.publishedAt)}</time>
+        <span> · {minutes} min read · {post.data.author}</span>
+      </p>
+      <p class="disclaimer">{disclaimer}</p>
+      {post.data.archived && (
+        <p class="disclaimer">Archived. This one compared products I no longer sell. The link stays up.</p>
+      )}
+      <div class="prose">
+        <Content />
+      </div>
+      {
+        post.data.tags.length > 0 && (
+          <p class="meta">
+            {post.data.tags.map((tag, index) => (
+              <>
+                {index > 0 && ", "}
+                <a href={`/blogs/learn/tag/${tagSlug(tag)}`}>{tag}</a>
+              </>
+            ))}
+          </p>
+        )
+      }
+      <FollowJourney id="follow" />
+      {
+        related.length > 0 && (
+          <>
+            <h2>More posts</h2>
+            <PostList posts={related} />
+          </>
+        )
+      }
+    </div>
+  </article>
+</Base>

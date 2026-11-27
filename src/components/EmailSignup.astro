@@ -1,0 +1,36 @@
+---
+import { newsletterEmbed } from "../config/site";
+
+interface Props {
+  id: string;
+}
+
+const { id } = Astro.props;
+const live = newsletterEmbed.trim().length > 0;
+---
+
+{
+  live ? (
+    <div class="embed" set:html={newsletterEmbed} />
+  ) : (
+    <form class="signup" action="/newsletter" method="post" data-signup>
+      <label for={id}>Email</label>
+      <div class="signup-row">
+        <input id={id} name="email" type="email" autocomplete="email" required />
+        <button type="submit">Subscribe</button>
+      </div>
+      <p class="fine" data-signup-note hidden>Nothing was saved. The form isn't connected yet.</p>
+      <p class="fine">This form isn't connected yet. Nothing gets saved.</p>
+      <script>
+        document.querySelectorAll("[data-signup]").forEach((form) => {
+          form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const note = form.querySelector("[data-signup-note]");
+            if (note instanceof HTMLElement) note.hidden = false;
+            if (form instanceof HTMLFormElement) form.reset();
+          });
+        });
+      </script>
+    </form>
+  )
+}

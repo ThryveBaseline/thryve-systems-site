@@ -1,0 +1,11 @@
+/products /archive 301
+/products/* /archive 301
+/collections /archive 301
+/collections/* /archive 301
+/cart / 301
+/cart/* / 301
+/policies /legal 301
+/policies/* /legal/:splat 301
+/about /pages/our-story 301
+/pages/press-coverage-2 / 301
+/pages/press-coverage-2/ / 301
