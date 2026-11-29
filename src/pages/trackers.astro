@@ -1,0 +1,56 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../config/site";
+
+const description =
+  "Two digital downloads on Etsy: a GLP-1 tracker workbook and printable PDF for $5.99, and a habit and protein tracker for Excel or Google Sheets, $6.";
+
+const glp1Url = "https://www.etsy.com/listing/4627535208/glp-1-tracker-spreadsheet-and-printable";
+const habitUrl = "https://www.etsy.com/listing/4627260407/habit-tracker-spreadsheet-and-protein";
+---
+
+<Base title="Trackers" description={description} path="/trackers">
+  <section class="page">
+    <div class="col">
+      <h1>Trackers</h1>
+      <p>I sell two trackers on Etsy. You pay on Etsy and download them to your own computer.</p>
+
+      <article class="offer">
+        <h2>GLP-1 Tracker Spreadsheet and Printable PDF</h2>
+        <p class="price">$5.99</p>
+        <p>
+          The download is an Excel workbook with 10 tabs and a 7-page PDF you can print. This is a digital download, not a physical item. The tabs include an injection log, a protein tracker, a side effects log, a weekly log, and a doctor visit log.
+        </p>
+        <p>
+          It is for someone keeping a personal record of injections, protein, side effects, weekly notes, and doctor visits. You type the entries in yourself. The file does not tell you what to inject or how much.
+        </p>
+        <p>
+          <a class="buy" href={glp1Url}>Buy the GLP-1 tracker on Etsy</a>
+        </p>
+      </article>
+
+      <article class="offer">
+        <h2>Habit Tracker and Protein Tracker</h2>
+        <p class="price">$6</p>
+        <p>
+          The download is two spreadsheet files and a PDF guide. The files work in Excel or Google Sheets. You buy this once, with no subscription and no account. This is a digital download, not a physical item.
+        </p>
+        <p>
+          Thryve_Habit_Tracker.xlsx is for up to 12 daily habits. The month is 31 days and follows the year and month you set. The dashboard shows the completion rate, the current streak, the longest streak, and a daily completion chart. There is also an annual page you fill in as you go. You type an x when you keep a habit, and the totals, percentages, and streaks update themselves.
+        </p>
+        <p>
+          Thryve_Protein_Tracker.xlsx is a food log of 500 rows. It keeps a daily total against a protein target you type in, 90 days at a time. The weekly review shows the days logged, the days at or over your target, the average, the total, and a chart of daily protein against your target.
+        </p>
+        <p>How_to_Open_Your_Thryve_Trackers.pdf explains how to open the files in Excel and in Google Sheets.</p>
+        <p>
+          <a class="buy" href={habitUrl}>Buy the habit and protein tracker on Etsy</a>
+        </p>
+      </article>
+
+      <p>This is a personal tracking tool, not medical advice. Follow your prescriber.</p>
+      <p>
+        For a question about either tracker, email <a href={`mailto:${site.email}`}>{site.email}</a>.
+      </p>
+    </div>
+  </section>
+</Base>
