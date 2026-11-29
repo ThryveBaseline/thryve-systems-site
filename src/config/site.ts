@@ -47,6 +47,7 @@ export const visibleSocials = socials.filter((item) => item.confirmed || showUnc
 export const nav = [
   { href: "/blogs/learn", label: "Writing" },
   { href: "/pages/our-story", label: "About" },
+  { href: "/trackers", label: "Trackers" },
   { href: "/archive", label: "Archive" },
   { href: "/contact", label: "Contact" },
 ] as const;

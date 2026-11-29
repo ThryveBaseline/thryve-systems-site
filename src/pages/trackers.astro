@@ -1,0 +1,47 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../config/site";
+
+const description =
+  "Two spreadsheets for sale on Etsy: a GLP-1 tracker workbook with a printable PDF for $5.99, and a habit and protein tracker for $6.";
+
+const glp1Url = "https://www.etsy.com/listing/4627535208/glp-1-tracker-spreadsheet-and-printable";
+const habitUrl = "https://www.etsy.com/listing/4627260407/habit-tracker-spreadsheet-and-protein";
+---
+
+<Base title="Trackers" description={description} path="/trackers">
+  <section class="page">
+    <div class="col">
+      <h1>Trackers</h1>
+      <p>I sell two spreadsheets on Etsy. You pay on Etsy and download the file to your own computer.</p>
+
+      <article class="offer">
+        <h2>GLP-1 Tracker Spreadsheet and Printable PDF</h2>
+        <p class="price">$5.99</p>
+        <p>
+          The download is an Excel workbook with 10 tabs and a 7-page PDF you can print. The tabs include an injection log, a protein tracker, a side effects log, a weekly log, and a doctor visit log.
+        </p>
+        <p>
+          It is for someone keeping a personal record of injections, protein, side effects, weekly notes, and doctor visits. You type the entries in yourself. The file does not tell you what to inject or how much.
+        </p>
+        <p>
+          <a class="buy" href={glp1Url}>Buy the GLP-1 tracker on Etsy</a>
+        </p>
+      </article>
+
+      <article class="offer">
+        <h2>Habit Tracker Spreadsheet and Protein Tracker</h2>
+        <p class="price">$6</p>
+        <p>This is a habit and protein tracking spreadsheet.</p>
+        <p>
+          <a class="buy" href={habitUrl}>Buy the habit tracker on Etsy</a>
+        </p>
+      </article>
+
+      <p>This is a personal tracking tool, not medical advice. Follow your prescriber.</p>
+      <p>
+        For a question about either file, email <a href={`mailto:${site.email}`}>{site.email}</a>.
+      </p>
+    </div>
+  </section>
+</Base>

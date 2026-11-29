@@ -15,6 +15,19 @@ function current(href: string) {
       <img src="/images/logo.jpg" alt="" width="52" height="52" />
       Thryve
     </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        {
+          nav.map((item) => (
+            <li>
+              <a href={item.href} aria-current={current(item.href) ? "page" : undefined}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
     <details class="menu">
       <summary class="menu__toggle">Menu</summary>
       <ul>
