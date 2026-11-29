@@ -47,6 +47,7 @@ const blocks = [org, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="google-site-verification" content="eHKIxDWBx4kYiRBGFjexdx3llIms8ZxlVfJ9yA7ybD0" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -72,5 +73,6 @@ const blocks = [org, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : 
       <slot />
     </main>
     <Footer />
+    <!-- Cloudflare Web Analytics --><script is:inline type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3d27a84ad1f44a9ab6facc4f199a097c"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

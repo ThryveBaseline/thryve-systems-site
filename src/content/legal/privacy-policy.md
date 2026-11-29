@@ -5,7 +5,9 @@ description: Privacy policy for Thryve Systems. Products are retired. This is ke
 
 > **Products are retired.** Thryve no longer sells or ships supplements. These terms are kept for past orders and for the record of the former store. They are not an offer to sell. Questions: [hello@thryve-systems.com](mailto:hello@thryve-systems.com).
 
-Last updated: October 30, 2026
+Last updated: November 29, 2026
+
+This site uses Cloudflare Web Analytics to count visits and referring sites, without cookies and without collecting information that identifies a person.
 
 Thryve Systems operates this store and website, including all related information, content, features, tools, products and services, in order to provide you, the customer, with a curated shopping experience (the "Services"). Thryve Systems is powered by Shopify, which enables us to provide the Services to you. This Privacy Policy describes how we collect, use, and disclose your personal information when you visit, use, or make a purchase or other transaction using the Services or otherwise communicate with us. If there is a conflict between our Terms of Service and this Privacy Policy, this Privacy Policy controls with respect to the collection, processing, and disclosure of your personal information.
 
