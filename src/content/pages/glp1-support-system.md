@@ -8,7 +8,7 @@ notice: I don't sell this anymore. The page is still here so the old link works.
 
 This page used to sell a three product bundle. Those products are retired. This is not a shop. It is not a treatment plan.
 
-The founder lost 90 pounds on a prescribed GLP-1, with changes to food and movement. The supplements did not cause that loss. The old page put "90 pounds lost" next to the lineup. That layout implied the products were responsible. They were not.
+The founder went from 271 to 183 pounds on a prescribed GLP-1, almost 90 pounds, with changes to food and movement. The supplements did not cause that loss. The old page put "90 pounds lost" next to the lineup. That layout implied the products were responsible. They were not.
 
 What the old page claimed:
 

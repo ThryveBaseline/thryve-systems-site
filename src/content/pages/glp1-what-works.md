@@ -23,7 +23,6 @@ Real life advice for real progress. And fewer surprises.
 [The scale](#scale)
 [Alcohol](#alcohol)
 [Myths](#myths)
-[Dosage](#dosage)
 [The quiet](#the-quiet)
 
 The Basics
@@ -203,7 +202,7 @@ A stall does not mean the medication stopped working.
 - Digestive lag
 - Normal adaptation
 
-Before increasing your dose: *zoom out 2 to 4 weeks, check the basics again, reduce pressure.* Progress often resumes once the body settles.
+If progress feels slow, zoom out 2 to 4 weeks, check the basics again, and take some pressure off. Progress often resumes once the body settles. Dose changes belong with your prescriber, not on this page.
 
 Measuring Progress
 
@@ -246,11 +245,11 @@ Fat loss is rarely linear. Slower progress is often more sustainable.
 
 Myth
 
-Increasing my dose will fix a stall.
+A stall means I should change my dose on my own.
 
 Reality
 
-Dose increases don't fix dehydration, poor sleep, stress, or under-eating.
+A stall is often dehydration, poor sleep, stress, or under-eating. Dose changes belong with your prescriber.
 
 Myth
 
@@ -267,31 +266,6 @@ The scale tells the full story.
 Reality
 
 It's one data point. Not the verdict.
-
-Important
-
-## Dosage Matters More Than You *Think*
-
-GLP-1 medications are not “more is better.”
-
-Units on a syringe represent a specific dose based on the medication's concentration. Increasing the amount without understanding the concentration, prescribed range, or how your body is responding can push you beyond intended dosing.
-
-### Higher doses increase the likelihood of:
-
-- Severe nausea
-- Vomiting
-- Dehydration
-- Intense digestive distress
-- Electrolyte imbalance
-- Needing medical care
-
-If progress feels slow, the answer is not quietly increasing your dose.
-
-Track your current dose, how long you've been on it, how your body is responding, and any side effects.
-
-**Then have informed conversations with your provider.**
-
-This is powerful medication. Treat it with respect.
 
 The Part Nobody Warns You About
 

@@ -370,7 +370,7 @@ REGEX_EDITS: list[tuple[str, str, str]] = [
     ),
     (
         r"After losing a significant amount of weight through better daily habits, dietary changes, supplement testing, and a GLP-1 wellness approach",
-        "After losing 90 pounds on a prescribed GLP-1, and changing how I ate and moved",
+        "After going from 271 to 183 pounds on a prescribed GLP-1, almost 90 pounds, and changing how I ate and moved",
         "Owner-stated 90 lb loss. Removed supplement testing as a cause of the weight loss.",
     ),
     (
@@ -653,7 +653,7 @@ BLOCK_PAGES = {
     "press-coverage-2": None,
     "glp1-support-system": """This page used to sell a three product bundle. Those products are retired. This is not a shop. It is not a treatment plan.
 
-The founder lost 90 pounds on a prescribed GLP-1, with changes to food and movement. The supplements did not cause that loss. The old page put "90 pounds lost" next to the lineup. That layout implied the products were responsible. They were not.
+The founder went from 271 to 183 pounds on a prescribed GLP-1, almost 90 pounds, with changes to food and movement. The supplements did not cause that loss. The old page put "90 pounds lost" next to the lineup. That layout implied the products were responsible. They were not.
 
 What the old page claimed:
 
