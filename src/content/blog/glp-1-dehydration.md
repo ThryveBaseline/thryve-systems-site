@@ -11,7 +11,7 @@ tags:
 - Digestion
 ---
 
-On tirzepatide (Zepbound, Mounjaro) or semaglutide (Ozempic, Wegovy), a lot of people drink water and still feel dry. Dry mouth, fatigue, headache, dizziness. I am not saying a drink fixes that. The advice to just drink more water skips how these drugs change the day.
+On a GLP-1 medication such as tirzepatide or semaglutide, a lot of people drink water and still feel dry. Dry mouth, fatigue, headache, dizziness. I am not saying a drink fixes that. The advice to just drink more water skips how these drugs change the day.
 
 They slow the stomach. Fluid can sit there. People also eat less, so they take in fewer minerals from food. Nausea or diarrhea, when those happen, waste more. Potassium is the mineral involved in moving water into cells. A drink that is mostly sodium does not cover that.
 

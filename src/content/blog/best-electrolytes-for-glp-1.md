@@ -1,7 +1,7 @@
 ---
 title: What to look for in an electrolyte drink on a GLP-1
-originalTitle: Best Electrolytes for People on a GLP-1 (Ozempic, Wegovy, Zepbound)
-description: On a GLP-1 like Ozempic or Wegovy? Reduced appetite and fluid intake change your electrolyte needs. How to choose an electrolyte that fits GLP-1 physiology.
+originalTitle: Best Electrolytes for People on a GLP-1
+description: On a GLP-1, reduced appetite and fluid intake change your electrolyte needs. How to choose an electrolyte that fits a lower-appetite day.
 publishedAt: '2026-07-21T17:55:37-04:00'
 updatedAt: '2026-07-21T17:55:37-04:00'
 author: The Thryve Team
@@ -11,7 +11,7 @@ tags:
 archived: true
 ---
 
-If you are on a GLP-1 medication like semaglutide (Ozempic, Wegovy) or tirzepatide (Zepbound, Mounjaro), your eating and drinking patterns have almost certainly changed. That shift matters for hydration, because a lot of your daily fluid and minerals normally come from food and from simply feeling thirsty and hungry. GLP-1s quiet both signals.
+If you are on a GLP-1 medication such as semaglutide or tirzepatide, your eating and drinking patterns have almost certainly changed. That shift matters for hydration, because a lot of your daily fluid and minerals normally come from food and from simply feeling thirsty and hungry. GLP-1s quiet both signals.
 
 To be clear up front: an electrolyte drink is a companion to your protocol, not a treatment for anything. It does not replace medical guidance, and it is not part of the medication. What it can do is help you support normal hydration and electrolyte balance while your appetite and intake are lower than usual.
 
