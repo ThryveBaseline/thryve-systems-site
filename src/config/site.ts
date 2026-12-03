@@ -2,7 +2,7 @@ export const site = {
   name: "Thryve Systems",
   title: "Thryve Systems",
   description:
-    "Chris Ellington on losing 90 pounds on a prescribed GLP-1, and the hydration and digestion questions that came with it.",
+    "Chris Ellington on going from 271 to 183 pounds on a prescribed GLP-1, almost 90 pounds, and the hydration and digestion questions that came with it.",
   url: "https://thryve-systems.com",
   email: "hello@thryve-systems.com",
   locale: "en_US",
